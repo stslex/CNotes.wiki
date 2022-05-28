@@ -1,3 +1,3 @@
 Welcome to the CNotes wiki!
 
-will be updated soon
+_will be updated soon_
