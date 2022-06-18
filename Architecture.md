@@ -1,6 +1,7 @@
 ### Sources:
 - [Google recomendations of App architecture in Android](https://developer.android.com/topic/architecture/)
 - Clean architecture
+
 # Project Structure 
 
 ## Core App
@@ -16,4 +17,24 @@ For example - core-ui contains UI logic with @Composable functions, which are re
 - new screen - new feature for it. 
 - common logic in features - common core for this features
 
-# MVVM
+# Feature Structure
+
+* Data layer:
+  * Repository
+  * Database source
+  * Api source
+  * Paging source and Paging mediators
+  * Data layer Entities
+  * Data Mappers
+* Domain layer:
+  * Interactor
+  * Domain Mapper
+  * Domain Entities
+* UI layer:
+  * View
+  * Presenter (View Model)
+  * UseCases
+  * UI Entites
+  * UI Mappers
+
+
